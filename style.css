@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap');
+:root { --ink:#172b3a; --muted:#607483; --teal:#087e8b; --paper:#f4f8fa; --line:#dce7eb; }
+html, body, [class*="css"] { font-family:'DM Sans',sans-serif; }
+.stApp { background:var(--paper); color:var(--ink); }
+[data-testid="stHeader"] { background:rgba(244,248,250,.92); }
+[data-testid="stSidebar"] { background:#102b3a; border-right:1px solid #254656; }
+[data-testid="stSidebar"] * { color:#edf7f8; }
+[data-testid="stSidebar"] [data-testid="stRadio"] label {
+    background:#193b4b; border:1px solid #315363; border-radius:10px;
+    padding:10px 12px; margin:6px 0;
+}
+[data-testid="stSidebar"] [data-testid="stRadio"] label:hover { background:#245466; }
+.main-title { color:#123b4a; font-size:2.15rem; line-height:1.2; font-weight:800;
+    letter-spacing:-.8px; margin:.3rem 0 .4rem 0; }
+.subtitle { color:var(--muted); font-size:1rem; margin-bottom:1.5rem; }
+.brand-mark { background:#087e8b; color:white; border-radius:12px; padding:12px 14px;
+    font-size:1.25rem; font-weight:800; letter-spacing:.4px; margin:8px 0 6px; }
+.health-card { background:#fff; border:1px solid var(--line); border-radius:14px;
+    padding:22px; box-shadow:0 5px 18px rgba(19,55,70,.06); margin-bottom:16px; }
+.status-healthy { border-top:4px solid #15966d; }
+.status-risk { border-top:4px solid #d84b4b; }
+.section-title { color:#173b4b; font-size:1.12rem; font-weight:700; margin-bottom:12px; }
+.diet-box { background:#fff; border:1px solid var(--line); border-radius:12px;
+    padding:16px 18px; margin-bottom:12px; min-height:210px; }
+.diet-include { border-top:4px solid #15966d; }
+.diet-avoid { border-top:4px solid #d84b4b; }
+[data-testid="stMetric"] { background:#fff; border:1px solid var(--line); border-radius:12px;
+    padding:14px 16px; box-shadow:0 3px 12px rgba(19,55,70,.04); }
+[data-testid="stMetricLabel"] { color:#607483; font-weight:600; }
+[data-testid="stMetricValue"] { color:#123b4a; font-weight:800; }
+[data-testid="stForm"] { background:#fff; border:1px solid var(--line); border-radius:16px;
+    padding:20px; box-shadow:0 5px 18px rgba(19,55,70,.05); }
+div[data-baseweb="input"] > div, div[data-baseweb="select"] > div { border-radius:9px; }
+.stButton > button, .stFormSubmitButton > button { background:#087e8b; color:#fff;
+    border:0; border-radius:9px; font-weight:700; padding:.65rem 1.2rem; }
+.stButton > button:hover, .stFormSubmitButton > button:hover { background:#075b66; color:#fff; }
+hr { border-color:#dce7eb; }
